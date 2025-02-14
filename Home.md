@@ -26,8 +26,9 @@
 - Spring Security Test — для тестирования безопасности приложения.
 - OpenAPI (Swagger) — для автоматической генерации документации API.
 
-Документация проекта в формате Javadoc
-[Javadoc]
+Документация проекта в формате Javadoc:
+
+[Javadoc](https://goodmn79.github.io/backend-react-avito/)
 
 Авторы Powered by ©AYE.team
 
