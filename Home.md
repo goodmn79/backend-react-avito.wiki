@@ -27,7 +27,7 @@
 
 **Документация проекта в формате Javadoc:**
 
-[Javadoc](https://goodmn79.github.io/backend-react-avito/javadoc/index.html)
+[Перейти к Javadoc](https://goodmn79.github.io/backend-react-avito/docs/index.html)
 
 **Авторы**
 
